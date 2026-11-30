@@ -1,13 +1,20 @@
+html {
+    scroll-snap-type: y proximity;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
 :root {
     --fondo: #0b1120;
     --texto: #e2e8f0;
     --texto-suave: #92a3bb;
     --acento: #93c5fd;
     --ok: #4ade80;
-    --parcial: #fb923c;
-    --caido: #f87171;
+    --parcial: #f5872e;
+    --caido: #f33131;
 
 }
+
 
 body {
     background-color: var(--fondo);
@@ -75,19 +82,27 @@ svg.enfocado .conexion.activa {
 }
 
 #panel-enlaces a {
-    color: white;
-    margin-right: 13px;
+    color: var(--acento);
+    border: 1px solid var(--acento);
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
 }
 
 #panel-enlaces a:hover{
-    color: red;
+    background: var(--acento);
+    color: var(--fondo);
 }
 #panel-cerrar {
     float: right;
     background: none;
     border: none;
-    color: white;
+    color: var(--texto-suave);
     cursor: pointer;
+}
+
+#panel-cerrar:hover {
+    color: var(--texto);
 }
 
 .nodo.ok .nodo-cuerpo {
@@ -112,7 +127,7 @@ svg.enfocado .conexion.activa {
     pointer-events: none;
 }
 
-header a {
+nav a {
     color: inherit;
 }
 
@@ -122,7 +137,7 @@ header a {
 #email-texto {
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
     white-space: nowrap;
 }
 
@@ -132,12 +147,11 @@ header a {
 }
 
 header {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 32px;
+    position: sticky;
+    top: 0px;
+    backdrop-filter: blur(8px);
+    background-color: rgba(11, 17, 32, 0.5);
+    z-index: 1;
 }
 
 header h1 {
@@ -157,9 +171,15 @@ nav {
 }
 
 main, section, footer {
+    scroll-snap-align: start;
     max-width: 1100px;
     margin: 0 auto;
     padding: 0 32px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 
@@ -215,4 +235,53 @@ main > p {
     border-radius: 12px;
     border: 1px solid #1e3a5f;;
     background-color: #111a2e;
+}
+
+#panel-stack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+}
+
+#panel-stack li{
+    padding: 2px 10px;
+    font-size: 0.9rem;
+    border-radius: 999px;
+    background-color: #1e293b;
+}
+#panel-enlaces {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+
+#panel-nombre {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+}
+
+
+footer{
+    align-items: center;
+    text-align: center;
+}
+footer nav {
+    gap: 30px;
+}
+
+footer .icono {
+  width: 35px;
+  height: 35px;
+}
+
+.menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 32px;
 }

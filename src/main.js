@@ -4,6 +4,7 @@ import {dibujarMapa, aplicarEstado} from './mapa.js'
 import {cargarEstado} from './estado.js'
 
 const svg = document.getElementById('mapa')
+const estadoCarga = document.getElementById('estado-carga')
 
 const email = document.getElementById('contacto-email')
 const emailTexto = document.getElementById('email-texto')
@@ -24,7 +25,11 @@ dibujarMapa(svg)
 try{
     const datos = await cargarEstado()
     aplicarEstado(svg, datos)
+    const fechaCarga = new Date(datos.ultima_comprobacion)
+    const hora = fechaCarga.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })
+    estadoCarga.textContent=`Última comprobación: ${hora}`
 }
 catch(error){
     console.warn('No se pudo cargar el estado', error)
+    estadoCarga.textContent =`No se ha podido comprobar el estado ahora mismo.`
 }

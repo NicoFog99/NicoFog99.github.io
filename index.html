@@ -8,10 +8,56 @@
   </head>
   <body>
     <header> 
+      <div class="menu">
       <div>
       <h1>Nicoló Foglino</h1>
       <p>Desarrollador web</p>
-      </div> 
+      </div>
+        <nav>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      </div>
+    </header>
+    <main id="proyectos">
+      <p>Mis proyectos y cómo se conectan. Pasa el ratón por un nodo o haz clic en un proyecto para ver más.</p>
+      <div class="escenario">
+      <svg id="mapa" viewBox="0 0 1240 760">  </svg>
+      <aside id="panel">
+        <div class="panel-contenido">
+        <button id="panel-cerrar" aria-label="Cerrar panel">x</button>
+        <h2 id="panel-nombre"></h2>
+        <p id="panel-descripcion"></p>
+        <ul id="panel-stack"></ul>
+        <div id="panel-enlaces"></div>
+        </div>
+      </aside>
+      </div>
+
+      <ul class="leyenda"> 
+       <li class="ok">Funciona</li>
+       <li class="parcial">Alguna caída</li>
+        <li class="caido">Caído</li>
+      </ul>
+      <p id="estado-carga">Comprobando estado...</p>
+    </main>
+      <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Me gusta construir aplicaciones que se comunican entre sí y entender qué pasa cuando algo falla. Por eso este portfolio es también un pequeño sistema conectado: un monitor que comprueba 
+          mis servicios cada hora. Me interesan especialmente la integración de aplicaciones y la ciberseguridad.
+        </p>
+        <dl>
+          <dt>Experiencia</dt>
+          <dd>Prácticas en Arenna Labs (consultoría)</dd>
+
+          <dt>Idiomas</dt>
+          <dd>Español, italiano e inglés</dd>
+        </dl>
+      </section>
+      <footer id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Hablamos? Escríbeme o búscame en LinkedIn.</p>
       <nav>
         <a  id="contacto-email" href="#" aria-label="Copiar email" title="Copiar email">
         <svg class="icono" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -37,43 +83,8 @@
 
         </a>
       </nav>
-    </header>
-    <main>
-      <p>Mis proyectos y cómo se conectan. Pasa el ratón por un nodo o haz clic en un proyecto para ver más.</p>
-      <div class="escenario">
-      <svg id="mapa" viewBox="0 0 1240 760">  </svg>
-      <aside id="panel">
-        <div class="panel-contenido">
-        <button id="panel-cerrar" aria-label="Cerrar panel">x</button>
-        <h2 id="panel-nombre"></h2>
-        <p id="panel-descripcion"></p>
-        <ul id="panel-stack"></ul>
-        <div id="panel-enlaces"></div>
-        </div>
-      </aside>
-      </div>
-
-      <ul class="leyenda"> 
-       <li class="ok">Funciona</li>
-       <li class="parcial">Alguna caída</li>
-        <li class="caido">Caído</li>
-      </ul>
-      <p id="estado-carga">Comprobando estado...</p>
-    </main>
-      <section>
-        <h2>Sobre mí</h2>
-        <p>Me gusta construir aplicaciones que se comunican entre sí y entender qué pasa cuando algo falla. Por eso este portfolio es también un pequeño sistema conectado: un monitor que comprueba 
-          mis servicios cada hora. Me interesan especialmente la integración de aplicaciones y la ciberseguridad.
-        </p>
-        <dl>
-          <dt>Experiencia</dt>
-          <dd>Prácticas en Arenna Labs (consultoría)</dd>
-
-          <dt>Idiomas</dt>
-          <dd>Español, italiano e inglés</dd>
-        </dl>
-      </section>
-      <footer>Nicoló Foglino · 2026 · <a href="https://github.com/NicoFog99/NicoFog99.github.io" target="_blank" rel="noopener noreferrer">Repositorio de este portfolio</a></footer>
-    <script type="module" src="/src/main.js"></script>
+      <p>Nicoló Foglino · 2026 · <a href="https://github.com/NicoFog99/NicoFog99.github.io" target="_blank" rel="noopener noreferrer">Repositorio de este portfolio</a></p>
+      </footer>
+      <script type="module" src="/src/main.js"></script>
   </body>
 </html>
