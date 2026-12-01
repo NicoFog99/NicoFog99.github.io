@@ -362,7 +362,9 @@ main .contenedor > p {
     font-size: 0.95rem;
 }
 
-#panel-stack {
+/* Etiquetas en forma de píldora: el stack del panel y las tecnologías de "Sobre mí" */
+#panel-stack,
+.etiquetas {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
@@ -371,7 +373,8 @@ main .contenedor > p {
     list-style: none;
 }
 
-#panel-stack li {
+#panel-stack li,
+.etiquetas li {
     padding: 2px 10px;
     border-radius: 999px;
     background-color: var(--superficie-2);
@@ -413,11 +416,46 @@ section {
     font-size: 1.1rem;
 }
 
+/* Dos fichas lado a lado: Trayectoria (más estrecha) y Tecnologías */
+.sobre-mi-fichas {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.ficha {
+    padding: 24px;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    background-color: var(--fondo);   /* un tono más oscuro que la sección: destaca la caja */
+}
+
+.ficha h3 {
+    margin: 0 0 16px;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--acento);
+}
+
 #sobre-mi dl {
     display: grid;
     grid-template-columns: max-content 1fr;
-    gap: 12px 32px;
-    margin: 24px 0 0;
+    gap: 12px 24px;
+    margin: 0;
+}
+
+/* Cada grupo de tecnologías: título pequeño y sus etiquetas debajo */
+.grupo-tec + .grupo-tec {
+    margin-top: 16px;
+}
+
+.grupo-tec h4 {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--texto-suave);
 }
 
 #sobre-mi dt {
@@ -597,6 +635,17 @@ footer .contenedor > p:last-child {
     }
 
     /* La ficha de "Sobre mí" en una sola columna */
+    /* Las dos fichas, una debajo de otra */
+    .sobre-mi-fichas {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 24px;
+    }
+
+    .ficha {
+        padding: 20px;
+    }
+
     #sobre-mi dl {
         grid-template-columns: 1fr;
         gap: 4px;
