@@ -35,7 +35,7 @@ export const nodos = [
         stack: ["Python", "Linux"],
         enlaces: []},
     {id: "proggest", nombre: "Proggest", sub: "gestión de empresa", tipo: "proyecto", pos: [1130, 650],
-        descripcion: "Participé en el desarrollo de Proggest, una aplicación ERP desarrollada por Arenna Labs.",
+        descripcion: "ERP de gestión empresarial desarrollado por Arenna Labs. Colaboré en su desarrollo y en la creación de nuevas funciones, como el módulo de facturación integrado con VeriFactu.",
         stack: ["Next.js", "React", "Tailwind CSS"],
         enlaces: []}
 ]
@@ -47,7 +47,7 @@ export const conexiones = [
     {origen: "portfolio", destino: "api-status", descripcion: "lee el estado en directo"},
     {origen: "apihub", destino: "apis", descripcion: "proxy limitado al catálogo"},
     {origen: "actions", destino: "apis", descripcion: "comprueba cada hora"},
-    {origen: "actions", destino: "apihub", descripcion: "comprueba cada hora", curva : -90},
+    {origen: "actions", destino: "apihub", descripcion: "comprueba cada hora", curva: -90},
     {origen: "actions", destino: "mythos", descripcion: "comprueba cada hora"},
     {origen: "actions", destino: "neon", descripcion: "guarda los resultados"},
     {origen: "api-status", destino: "neon", descripcion: "lee el historial"},

@@ -1,4 +1,4 @@
-import { test, expect, expectTypeOf } from 'vitest'
+import { test, expect } from 'vitest'
 import { nodos, conexiones, nodoPorId } from './proyectos'
 
 
